@@ -1,11 +1,7 @@
 daysInfo.json structure:
 {
     "1.2.2021": {
-            "notes": [
-            	{"0" : "This is my first note"},
-            	{"1" : "Second note"}
-            ],
-
+            "notes": ["This is my first note", "Second note"],
             "trainings": ["myTraining"]
     }
 }
