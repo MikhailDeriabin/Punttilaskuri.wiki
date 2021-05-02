@@ -1,4 +1,4 @@
-Welcome to the Punttilaskuri wiki!
+Welcome to the ExerciseMemo wiki!
 
-com.example.punttilaskuri.fileHandlers package class diagram:
+Class diagram:
 https://drive.google.com/file/d/1eosqU7Y5YYLf6gzO9KwHiw1791Xqnkzc/view?usp=sharing
