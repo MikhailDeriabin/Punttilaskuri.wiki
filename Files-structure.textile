@@ -5,3 +5,18 @@ daysInfo.json structure:
             "trainings": ["myTraining"]
     }
 }
+
+trainingsInfo.json structure:
+{
+	"myTraining" : {
+		"move1" : [10, 3], //times, loops
+		"move2" : [5, 1]
+	}
+}
+
+movesPref.json structure:
+{
+	"movesNames" : [
+		"move1"
+	]
+}
